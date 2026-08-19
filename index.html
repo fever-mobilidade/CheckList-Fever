@@ -90,7 +90,7 @@
             <label>KM Atual *</label><input type="number" id="km" required oninput="if(this.value.length > 8) this.value = this.value.slice(0, 8);">
             <label>Cliente</label><input type="text" id="empresa" readonly>
             <label>CNPJ</label><input type="text" id="cnpj" readonly>
-            <label>Usuário (digite seu nome completo) *</label><input type="text" id="usuario" placeholder="André da Silva" minlength="10" maxlength="60" required>
+            <label>Usuário (digite seu nome completo) *</label><input type="text" id="usuario" placeholder=" Ex: André da Silva" minlength="10" maxlength="60" onclick="resetarBusca()" required>
             <label>Telefone *</label><input type="tel" id="telefone" oninput="maskTel(this)" required maxlength="15">
             <label>Data *</label><input type="date" id="dataRecebimento" required>
 
